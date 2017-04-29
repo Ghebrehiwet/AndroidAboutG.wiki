@@ -9,3 +9,4 @@ When the top-left cell is tapped, take the user to a new screen that displays a 
 This simplified RecyclerView tutorial should help clarify the necessary components: 
 
 http://www.android-examples.com/android-simple-recyclerview-example-tutorial/ (Links to an external site.) 
+
